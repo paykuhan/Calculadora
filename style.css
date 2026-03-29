@@ -1,0 +1,30 @@
+#calculadora {
+  background: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+#calculadora input {
+  margin: 5px;
+  padding: 8px;
+  width: 90%;
+}
+
+#calculadora button {
+  margin: 5px;
+  padding: 10px;
+  width: 100px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background: #0072ff;
+  color: white;
+  transition: background 0.3s;
+}
+
+#calculadora button:hover {
+  background: #0056b3;
+}
